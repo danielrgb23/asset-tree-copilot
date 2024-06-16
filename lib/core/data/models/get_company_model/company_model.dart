@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:tractian_challenger_mobile/core/models/company_entity_model.dart';
+import 'package:tractian_challenger_mobile/core/domain/entities/get_company_entity/company_entity_model.dart';
 import 'package:tractian_challenger_mobile/share/base/models/base_model.dart';
 
 class CompanyModel extends CompanyEntityModel implements Model {
