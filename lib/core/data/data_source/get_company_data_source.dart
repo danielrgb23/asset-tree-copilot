@@ -1,8 +1,7 @@
-import 'package:tractian_challenger_mobile/core/models/company_entity_model.dart';
-import 'package:tractian_challenger_mobile/core/models/company_list_model.dart';
+import 'package:tractian_challenger_mobile/core/domain/entities/get_company_entity/company_entity_model.dart';
+import 'package:tractian_challenger_mobile/core/data/models/get_company_model/company_list_model.dart';
 
 import '../../../../core/constants/constants.dart';
-import 'package:tractian_challenger_mobile/core/models/company_model.dart';
 import 'package:tractian_challenger_mobile/share/base/data_source/data_source.dart';
 import 'package:tractian_challenger_mobile/share/boundaries/http_connection/http_facade.dart';
 

@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:tractian_challenger_mobile/core/models/company_entity_model.dart';
-import 'package:tractian_challenger_mobile/core/models/company_model.dart';
+import 'package:tractian_challenger_mobile/core/domain/entities/get_company_entity/company_entity_model.dart';
 import 'package:tractian_challenger_mobile/core/domain/usecases/get_company_usecase.dart';
 
 class GetCompanyController {

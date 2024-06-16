@@ -1,8 +1,6 @@
-import 'package:get/get.dart';
 import 'package:flutter/material.dart';
 import 'package:get_it/get_it.dart';
 import 'package:tractian_challenger_mobile/core/controllers/get_company_controller.dart';
-import 'package:tractian_challenger_mobile/view/assets_view.dart';
 
 class HomeView extends StatefulWidget {
   const HomeView({super.key});
