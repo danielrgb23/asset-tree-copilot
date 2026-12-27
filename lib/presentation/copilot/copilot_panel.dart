@@ -146,19 +146,15 @@ class _ModeNotice extends StatelessWidget {
         color: colors.tertiaryContainer,
         borderRadius: BorderRadius.circular(8),
       ),
-      child: Text(
-        switch (mode) {
-          AssistantMode.demo =>
-            'Modo demonstração: respostas por regras locais, sem modelo de IA '
-                'e sem rede.',
-          AssistantMode.gemini =>
-            'Gemini: a pergunta e os ativos consultados são enviados ao '
-                'Google. Confira as respostas antes de agir.',
-          AssistantMode.notConfigured =>
-            'Copiloto sem configuração válida.',
-        },
-        style: TextStyle(color: colors.onTertiaryContainer),
-      ),
+      child: Text(switch (mode) {
+        AssistantMode.demo =>
+          'Modo demonstração: respostas por regras locais, sem modelo de IA '
+              'e sem rede.',
+        AssistantMode.gemini =>
+          'Gemini: a pergunta e os ativos consultados são enviados ao '
+              'Google. Confira as respostas antes de agir.',
+        AssistantMode.notConfigured => 'Copiloto sem configuração válida.',
+      }, style: TextStyle(color: colors.onTertiaryContainer)),
     );
   }
 }

@@ -1,12 +1,8 @@
 import 'package:asset_tree_copilot/domain/assets/asset_node.dart';
 import 'package:asset_tree_copilot/domain/assets/asset_tree.dart';
 
-AssetNode location(String id, String name, {String? parent}) => AssetNode(
-  id: id,
-  name: name,
-  kind: AssetKind.location,
-  parentId: parent,
-);
+AssetNode location(String id, String name, {String? parent}) =>
+    AssetNode(id: id, name: name, kind: AssetKind.location, parentId: parent);
 
 AssetNode asset(String id, String name, {String? parent, String? location}) =>
     AssetNode(
@@ -40,12 +36,7 @@ AssetTree smallPlant() => AssetTree.build([
   asset('motor-a', 'Motor A', location: 'prod'),
   asset('motor-b', 'Motor B', location: 'prod'),
   asset('bomba', 'Bomba Reserva', location: 'util'),
-  sensor(
-    'a-vib',
-    'Mancal',
-    parent: 'motor-a',
-    status: SensorStatus.alert,
-  ),
+  sensor('a-vib', 'Mancal', parent: 'motor-a', status: SensorStatus.alert),
   sensor('a-ene', 'Corrente', parent: 'motor-a', type: SensorType.energy),
   sensor('b-vib', 'Eixo', parent: 'motor-b'),
   sensor(

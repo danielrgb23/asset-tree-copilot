@@ -188,7 +188,9 @@ final class DemoAssistant implements AiAssistant {
       );
     }
     final complete = found.total == found.nodeIds.length;
-    final assets = complete ? _assetsWith(tree, found.nodeIds) : const <String>[];
+    final assets = complete
+        ? _assetsWith(tree, found.nodeIds)
+        : const <String>[];
     final where = assets.isEmpty ? '' : ': ${assets.join(', ')}';
     return AssistantReply(
       text:

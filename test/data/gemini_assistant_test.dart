@@ -18,9 +18,7 @@ final class _ScriptedSession implements ModelSession {
   Future<ModelTurn> sendQuestion(String question) async => _next();
 
   @override
-  Future<ModelTurn> sendToolResponses(
-    List<ModelToolResponse> responses,
-  ) async {
+  Future<ModelTurn> sendToolResponses(List<ModelToolResponse> responses) async {
     this.responses.add(responses);
     return _next();
   }
@@ -110,10 +108,7 @@ void main() {
   test('interrompe modelo que nunca conclui', () async {
     final session = _ScriptedSession([findCritical]);
 
-    await expectLater(
-      run(session),
-      throwsA(isA<AssistantInvalidResponse>()),
-    );
+    await expectLater(run(session), throwsA(isA<AssistantInvalidResponse>()));
     expect(session.responses, hasLength(GeminiAssistant.maxRounds - 1));
   });
 

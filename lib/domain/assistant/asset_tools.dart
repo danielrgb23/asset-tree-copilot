@@ -77,22 +77,18 @@ final class AssetTools {
   };
 
   static final List<ToolSpec> specs = [
-    ToolSpec(
-      searchAssets,
-      'Busca locais, ativos e componentes pelo nome.',
-      [
-        const ToolParameter(
-          'query',
-          'Palavras do nome, no singular, sem artigos. Ex.: "motor".',
-          isRequired: true,
-        ),
-        ToolParameter(
-          'kind',
-          'Restringe o tipo de item.',
-          allowedValues: _kinds.keys.toList(),
-        ),
-      ],
-    ),
+    ToolSpec(searchAssets, 'Busca locais, ativos e componentes pelo nome.', [
+      const ToolParameter(
+        'query',
+        'Palavras do nome, no singular, sem artigos. Ex.: "motor".',
+        isRequired: true,
+      ),
+      ToolParameter(
+        'kind',
+        'Restringe o tipo de item.',
+        allowedValues: _kinds.keys.toList(),
+      ),
+    ]),
     ToolSpec(
       filterAssets,
       'Lista sensores por situação e/ou grandeza medida. Use para perguntas '
@@ -131,7 +127,9 @@ final class AssetTools {
 
   ToolResult call(String name, Map<String, Object?> arguments) {
     final spec = specs.where((spec) => spec.name == name).firstOrNull;
-    if (spec == null) return ToolResult.failure('Ferramenta "$name" não existe.');
+    if (spec == null) {
+      return ToolResult.failure('Ferramenta "$name" não existe.');
+    }
 
     final values = <String, String>{};
     for (final parameter in spec.parameters) {

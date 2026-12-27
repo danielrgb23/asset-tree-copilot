@@ -15,7 +15,6 @@ linter:
     - always_declare_return_types
     - always_use_package_imports
     - avoid_dynamic_calls
-    - avoid_redundant_argument_values
     - directives_ordering
     - prefer_const_constructors
     - prefer_const_declarations

@@ -1,7 +1,6 @@
 import 'dart:async';
 import 'dart:math' as math;
 
-import 'package:asset_tree_copilot/domain/assets/asset_filter.dart';
 import 'package:asset_tree_copilot/domain/assets/asset_node.dart';
 import 'package:asset_tree_copilot/domain/assets/asset_tree.dart';
 import 'package:asset_tree_copilot/domain/assistant/ai_assistant.dart';

@@ -133,9 +133,8 @@ void main() {
 
       expect(tree.issues, isEmpty);
       expect(
-        [
-          for (var i = 0; i < tree.length; i++) tree.nodeAt(i),
-        ].where((node) => node.isCritical),
+        [for (var i = 0; i < tree.length; i++) tree.nodeAt(i)]
+            .where((node) => node.isCritical),
         isNotEmpty,
       );
     });

@@ -60,7 +60,9 @@ class AssetRow extends StatelessWidget {
                 SizedBox.square(
                   dimension: 24,
                   child: hasChildren
-                      ? Icon(isExpanded ? Icons.expand_more : Icons.chevron_right)
+                      ? Icon(
+                          isExpanded ? Icons.expand_more : Icons.chevron_right,
+                        )
                       : null,
                 ),
                 Icon(iconFor(node), size: 20, color: colors.onSurfaceVariant),
@@ -101,6 +103,8 @@ class AssetRow extends StatelessWidget {
     if (node.isCritical)
       'crítico'
     else if (criticalCount > 0)
-      criticalCount == 1 ? '1 sensor crítico' : '$criticalCount sensores críticos',
+      criticalCount == 1
+          ? '1 sensor crítico'
+          : '$criticalCount sensores críticos',
   ].join(', ');
 }

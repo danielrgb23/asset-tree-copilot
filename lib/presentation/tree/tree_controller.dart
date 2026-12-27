@@ -30,8 +30,9 @@ final class TreeController extends ChangeNotifier {
   /// Quantos itens satisfazem o filtro, ou `null` sem filtro.
   int? get matchCount => _selection?.matches.length;
 
-  bool isExpanded(String id) =>
-      _selection == null ? _expanded.contains(id) : !_collapsedInFilter.contains(id);
+  bool isExpanded(String id) => _selection == null
+      ? _expanded.contains(id)
+      : !_collapsedInFilter.contains(id);
 
   bool hasVisibleChildren(int position) =>
       _selection?.hasIncludedChildren(position) ?? tree.hasChildrenAt(position);
