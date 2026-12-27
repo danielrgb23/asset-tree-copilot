@@ -1,1 +1,0 @@
-const String apiUrl = 'https://fake-api.tractian.com';
