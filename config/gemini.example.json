@@ -1,0 +1,8 @@
+{
+  "AI_PROVIDER": "gemini",
+  "GEMINI_MODEL": "gemini-4-hydrogen",
+  "FIREBASE_API_KEY": "",
+  "FIREBASE_APP_ID": "",
+  "FIREBASE_PROJECT_ID": "",
+  "FIREBASE_MESSAGING_SENDER_ID": ""
+}
