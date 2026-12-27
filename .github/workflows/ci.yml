@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [main, 'feat/**']
+    branches: [main]
   pull_request:
 
 permissions:
@@ -35,9 +35,6 @@ jobs:
       - name: Test
         if: always()
         run: flutter test
-      - name: TEMP shots
-        if: always()
-        run: flutter test tool_tmp/shots_test.dart
 
   android:
     runs-on: ubuntu-latest
