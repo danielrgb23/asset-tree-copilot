@@ -177,10 +177,10 @@ final class DemoAssistant implements AiAssistant {
     final subject = [
       if (sensorType == 'energy') 'de energia',
       if (sensorType == 'vibration') 'de vibração',
-      if (status == 'critical') 'em estado crítico',
+      if (status == 'critical') 'em alerta',
       if (status == 'operating') 'operando',
     ].join(' ');
-    final scope = query.isEmpty ? '' : ' em "$query"';
+    final scope = query.isEmpty ? '' : ' para "$query"';
     if (found.total == 0) {
       return AssistantReply(
         text: 'Não encontrei sensores $subject$scope.',

@@ -230,6 +230,7 @@ class _TreeHeader extends StatelessWidget {
             spacing: 8,
             children: [
               FilterChip(
+                showCheckmark: false,
                 avatar: const Icon(Icons.error_outline),
                 label: const Text('Crítico'),
                 selected: filter.status == SensorStatus.alert,
@@ -238,6 +239,7 @@ class _TreeHeader extends StatelessWidget {
                 ),
               ),
               FilterChip(
+                showCheckmark: false,
                 avatar: const Icon(Icons.bolt),
                 label: const Text('Energia'),
                 selected: filter.sensorType == SensorType.energy,
@@ -245,6 +247,7 @@ class _TreeHeader extends StatelessWidget {
                     _toggleSensor(SensorType.energy, selected),
               ),
               FilterChip(
+                showCheckmark: false,
                 avatar: const Icon(Icons.vibration),
                 label: const Text('Vibração'),
                 selected: filter.sensorType == SensorType.vibration,
