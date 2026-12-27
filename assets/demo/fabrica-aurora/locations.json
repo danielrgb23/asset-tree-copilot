@@ -1,0 +1,9 @@
+[
+  {"id": "loc-producao", "name": "Setor de Produção", "parentId": null},
+  {"id": "loc-envase-1", "name": "Linha de Envase 1", "parentId": "loc-producao"},
+  {"id": "loc-envase-2", "name": "Linha de Envase 2", "parentId": "loc-producao"},
+  {"id": "loc-utilidades", "name": "Utilidades", "parentId": null},
+  {"id": "loc-caldeiras", "name": "Casa de Caldeiras", "parentId": "loc-utilidades"},
+  {"id": "loc-bombas", "name": "Casa de Bombas", "parentId": "loc-utilidades"},
+  {"id": "loc-almoxarifado", "name": "Almoxarifado", "parentId": null}
+]

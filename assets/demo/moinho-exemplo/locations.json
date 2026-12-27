@@ -1,0 +1,6 @@
+[
+  {"id": "loc-moagem", "name": "Moagem", "parentId": null},
+  {"id": "loc-ensaque", "name": "Ensaque", "parentId": null},
+  {"id": "loc-silo-a", "name": "Silo A", "parentId": "loc-silo-b"},
+  {"id": "loc-silo-b", "name": "Silo B", "parentId": "loc-silo-a"}
+]
