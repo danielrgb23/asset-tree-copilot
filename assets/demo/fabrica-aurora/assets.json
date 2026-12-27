@@ -1,0 +1,21 @@
+[
+  {"id": "ast-esteira-1", "name": "Esteira Transportadora 1", "locationId": "loc-envase-1", "parentId": null, "sensorType": null, "status": null},
+  {"id": "ast-motor-e1", "name": "Motor da Esteira 1", "locationId": null, "parentId": "ast-esteira-1", "sensorType": null, "status": null},
+  {"id": "sen-motor-e1-vib", "name": "Vibração do Mancal E1", "locationId": null, "parentId": "ast-motor-e1", "sensorType": "vibration", "status": "alert"},
+  {"id": "sen-motor-e1-ene", "name": "Corrente do Motor E1", "locationId": null, "parentId": "ast-motor-e1", "sensorType": "energy", "status": "operating"},
+  {"id": "ast-envasadora-1", "name": "Envasadora 1", "locationId": "loc-envase-1", "parentId": null, "sensorType": null, "status": null},
+  {"id": "sen-envasadora-1-ene", "name": "Consumo da Envasadora 1", "locationId": null, "parentId": "ast-envasadora-1", "sensorType": "energy", "status": "operating"},
+  {"id": "ast-esteira-2", "name": "Esteira Transportadora 2", "locationId": "loc-envase-2", "parentId": null, "sensorType": null, "status": null},
+  {"id": "ast-motor-e2", "name": "Motor da Esteira 2", "locationId": null, "parentId": "ast-esteira-2", "sensorType": null, "status": null},
+  {"id": "sen-motor-e2-vib", "name": "Vibração do Mancal E2", "locationId": null, "parentId": "ast-motor-e2", "sensorType": "vibration", "status": "operating"},
+  {"id": "sen-motor-e2-ene", "name": "Corrente do Motor E2", "locationId": null, "parentId": "ast-motor-e2", "sensorType": "energy", "status": "alert"},
+  {"id": "ast-caldeira", "name": "Caldeira Principal", "locationId": "loc-caldeiras", "parentId": null, "sensorType": null, "status": null},
+  {"id": "ast-ventilador", "name": "Ventilador de Tiragem", "locationId": null, "parentId": "ast-caldeira", "sensorType": null, "status": null},
+  {"id": "sen-ventilador-vib", "name": "Vibração do Ventilador", "locationId": null, "parentId": "ast-ventilador", "sensorType": "vibration", "status": "operating"},
+  {"id": "sen-caldeira-ene", "name": "Consumo da Caldeira", "locationId": null, "parentId": "ast-caldeira", "sensorType": "energy", "status": "operating"},
+  {"id": "ast-bomba-1", "name": "Bomba Principal", "locationId": "loc-bombas", "parentId": null, "sensorType": null, "status": null},
+  {"id": "sen-bomba-1-vib", "name": "Vibração da Bomba Principal", "locationId": null, "parentId": "ast-bomba-1", "sensorType": "vibration", "status": "alert"},
+  {"id": "ast-bomba-2", "name": "Bomba Reserva", "locationId": "loc-bombas", "parentId": null, "sensorType": null, "status": null},
+  {"id": "sen-bomba-2-vib", "name": "Vibração do Conjunto B2", "locationId": null, "parentId": "ast-bomba-2", "sensorType": "vibration", "status": "operating"},
+  {"id": "sen-ambiente", "name": "Medidor Geral de Energia", "locationId": null, "parentId": null, "sensorType": "energy", "status": "operating"}
+]

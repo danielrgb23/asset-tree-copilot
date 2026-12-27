@@ -1,0 +1,10 @@
+[
+  {"id": "ast-moinho", "name": "Moinho de Rolos", "locationId": "loc-moagem", "parentId": null, "sensorType": null, "status": null},
+  {"id": "ast-motor-moinho", "name": "Motor do Moinho", "locationId": null, "parentId": "ast-moinho", "sensorType": null, "status": null},
+  {"id": "sen-motor-moinho-vib", "name": "Vibração do Eixo", "locationId": null, "parentId": "ast-motor-moinho", "sensorType": "vibration", "status": "alert"},
+  {"id": "sen-motor-moinho-ene", "name": "Corrente de Partida", "locationId": null, "parentId": "ast-motor-moinho", "sensorType": "energy", "status": "operating"},
+  {"id": "ast-ensacadeira", "name": "Ensacadeira", "locationId": "loc-ensaque", "parentId": null, "sensorType": null, "status": null},
+  {"id": "sen-ensacadeira-ene", "name": "Consumo da Ensacadeira", "locationId": null, "parentId": "ast-ensacadeira", "sensorType": "energy", "status": "operating"},
+  {"id": "ast-exaustor", "name": "Exaustor", "locationId": null, "parentId": "ast-removido", "sensorType": null, "status": null},
+  {"id": "sen-exaustor-vib", "name": "Vibração do Rotor", "locationId": null, "parentId": "ast-exaustor", "sensorType": "vibration", "status": "operating"}
+]

@@ -41,3 +41,8 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Configuração local do modo Gemini (copie de config/gemini.example.json)
+/config/*.local.json
+google-services.json
+GoogleService-Info.plist
